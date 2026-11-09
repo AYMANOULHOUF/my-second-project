@@ -1,7 +1,7 @@
 // DOM elements
 const startScreen = document.getElementById("start_screen");
 const quizScreen = document.getElementById("quiz_screen");
-const resultScreen = document.getElementById("reult_screen");
+const resultScreen = document.getElementById("result_screen");
 const startButton = document.getElementById("start_quiz");
 const questionText = document.getElementById("question_text");
 const answersContainer = document.getElementById("answers_container");
